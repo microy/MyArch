@@ -3,7 +3,12 @@
 https://wiki.archlinux.org/title/KDE
 https://community.kde.org/Distributions/Packaging_Recommendations
 
+## Plasma Login Manager
 
+```
+pacman -Syu plasma-login-manager
+systemctl enable plasmalogin.service
+```
 
 ## Background Couleur
 ```
