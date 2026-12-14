@@ -4,8 +4,9 @@ drawio-desktop
 firefox
 firefox-i18n-fr
 gimp
-hunspell-en_US
-hunspell-fr
+hunspell-en_us
+hunspell-en_gb
+hunspell-fr-classical
 hyphen
 hyphen-en
 hyphen-fr
@@ -23,7 +24,6 @@ thunderbird-i18n-fr
 unison
 virtualbox
 virtualbox-guest-iso
-virtualbox-host-modules-arch
-virtualbox-host-modules-lts
+virtualbox-host-dkms
 wireshark-qt
 xournalpp
